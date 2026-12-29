@@ -6,5 +6,25 @@
     "name": "ecto0310",
     "url": "https://github.com/ecto0310"
   },
-  "packages": {}
+  "packages": {
+    "jp.ecto0310.avatar-checks": {
+      "versions": {
+        "0.1.0": {
+          "name": "jp.ecto0310.avatar-checks",
+          "displayName": "Avatar Checks",
+          "version": "0.1.0",
+          "url": "https://vpm.ecto0310.jp/avatar-checks/package-v0.1.0.zip",
+          "repo": "https://vpm.ecto0310.jp/vpm.json",
+          "unity": "2022.3",
+          "description": "Editor-only checks and pose captures for humanoid avatars built with NDMF.",
+          "vpmDependencies": {
+            "nadena.dev.ndmf": ">=1.15.0 <2.0.0",
+            "com.vrchat.avatars": ">=3.7.0 <4.0.0"
+          },
+          "documentationUrl": "https://github.com/ecto0310/vrchat_avatar_checks",
+          "zipSHA256": "21cc4f6e966efaf05d0b06d9c2b88a3e43fa9afd59f6cdb31b81181aa47727c9"
+        }
+      }
+    }
+  }
 }
